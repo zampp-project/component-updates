@@ -6,7 +6,7 @@ This repository is being initialized for the ZAMPP 5.0.1 Update Manager. No inst
 
 ## Component catalog
 
-| Component | Directory | Planned release tag |
+| Component | Directory | Release tag |
 | --- | --- | --- |
 | Apache HTTP Server | [apache/](apache/) | `apache` |
 | MariaDB Server | [mariadb/](mariadb/) | `mariadb` |
@@ -18,8 +18,10 @@ This repository is being initialized for the ZAMPP 5.0.1 Update Manager. No inst
 | FileZilla | [filezilla/](filezilla/) | `filezilla` |
 | Webalizer | [webalizer/](webalizer/) | `webalizer` |
 | WebDAV | [webdav/](webdav/) | `webdav` |
+| ZAMPP Control Panel | [control-panel/](control-panel/) | `control-panel` |
+| ZAMPP Upgrade Engine | [upgrade-engine/](upgrade-engine/) | `upgrade-engine` |
 
-The [central registry](components.json) points to each component manifest. ZIP archives and checksum files will be hosted in [GitHub Releases](https://github.com/zampp-project/component-updates/releases), not committed to the source tree. Release tags listed above are reserved identifiers, not published releases.
+The [central registry](components.json) points to each component manifest. ZIP archives and checksum files will be hosted in [GitHub Releases](https://github.com/zampp-project/component-updates/releases), not committed to the source tree. Release tags identify permanent distribution categories; a published category alone does not indicate an installable package.
 
 ## Release safety
 

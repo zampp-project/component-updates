@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "component": "control-panel",
+  "name": "ZAMPP Control Panel",
+  "release_tag": "control-panel",
+  "packages": []
+}

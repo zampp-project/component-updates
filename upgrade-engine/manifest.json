@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "component": "upgrade-engine",
+  "name": "ZAMPP Upgrade Engine",
+  "release_tag": "upgrade-engine",
+  "packages": []
+}

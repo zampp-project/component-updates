@@ -51,6 +51,16 @@
       "name": "WebDAV",
       "release_tag": "webdav",
       "manifest": "webdav/manifest.json"
+    },
+    "control-panel": {
+      "name": "ZAMPP Control Panel",
+      "release_tag": "control-panel",
+      "manifest": "control-panel/manifest.json"
+    },
+    "upgrade-engine": {
+      "name": "ZAMPP Upgrade Engine",
+      "release_tag": "upgrade-engine",
+      "manifest": "upgrade-engine/manifest.json"
     }
   }
 }
