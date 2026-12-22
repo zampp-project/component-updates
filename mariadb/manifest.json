@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "component": "mariadb",
+  "name": "MariaDB Server",
+  "release_tag": "mariadb",
+  "packages": []
+}

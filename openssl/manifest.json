@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "component": "openssl",
+  "name": "OpenSSL",
+  "release_tag": "openssl",
+  "packages": []
+}

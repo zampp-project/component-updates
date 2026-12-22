@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "component": "tomcat",
+  "name": "Apache Tomcat",
+  "release_tag": "tomcat",
+  "packages": []
+}

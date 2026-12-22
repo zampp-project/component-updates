@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "component": "webalizer",
+  "name": "Webalizer",
+  "release_tag": "webalizer",
+  "packages": []
+}

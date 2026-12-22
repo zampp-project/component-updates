@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "component": "phpmyadmin",
+  "name": "phpMyAdmin",
+  "release_tag": "phpmyadmin",
+  "packages": []
+}

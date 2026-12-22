@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "component": "filezilla",
+  "name": "FileZilla",
+  "release_tag": "filezilla",
+  "packages": []
+}

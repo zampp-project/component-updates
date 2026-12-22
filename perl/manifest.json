@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "component": "perl",
+  "name": "Perl",
+  "release_tag": "perl",
+  "packages": []
+}

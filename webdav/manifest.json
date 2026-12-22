@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "component": "webdav",
+  "name": "WebDAV",
+  "release_tag": "webdav",
+  "packages": []
+}

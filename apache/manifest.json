@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "component": "apache",
+  "name": "Apache HTTP Server",
+  "release_tag": "apache",
+  "packages": []
+}

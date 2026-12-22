@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "repository": "zampp-project/component-updates",
+  "components": {
+    "apache": {
+      "name": "Apache HTTP Server",
+      "release_tag": "apache",
+      "manifest": "apache/manifest.json"
+    },
+    "mariadb": {
+      "name": "MariaDB Server",
+      "release_tag": "mariadb",
+      "manifest": "mariadb/manifest.json"
+    },
+    "openssl": {
+      "name": "OpenSSL",
+      "release_tag": "openssl",
+      "manifest": "openssl/manifest.json"
+    },
+    "phpmyadmin": {
+      "name": "phpMyAdmin",
+      "release_tag": "phpmyadmin",
+      "manifest": "phpmyadmin/manifest.json"
+    },
+    "perl": {
+      "name": "Perl",
+      "release_tag": "perl",
+      "manifest": "perl/manifest.json"
+    },
+    "tomcat": {
+      "name": "Apache Tomcat",
+      "release_tag": "tomcat",
+      "manifest": "tomcat/manifest.json"
+    },
+    "sendmail": {
+      "name": "Sendmail",
+      "release_tag": "sendmail",
+      "manifest": "sendmail/manifest.json"
+    },
+    "filezilla": {
+      "name": "FileZilla",
+      "release_tag": "filezilla",
+      "manifest": "filezilla/manifest.json"
+    },
+    "webalizer": {
+      "name": "Webalizer",
+      "release_tag": "webalizer",
+      "manifest": "webalizer/manifest.json"
+    },
+    "webdav": {
+      "name": "WebDAV",
+      "release_tag": "webdav",
+      "manifest": "webdav/manifest.json"
+    }
+  }
+}
