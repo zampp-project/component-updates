@@ -61,6 +61,11 @@
       "name": "ZAMPP Upgrade Engine",
       "release_tag": "upgrade-engine",
       "manifest": "upgrade-engine/manifest.json"
+    },
+    "help-center": {
+      "name": "ZAMPP Help Center",
+      "release_tag": "help-center",
+      "manifest": "help-center/manifest.json"
     }
   }
 }
