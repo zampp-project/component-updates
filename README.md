@@ -39,3 +39,19 @@ All component manifests start with an empty package list. The installation contr
 ## Licensing
 
 Component binaries and associated materials remain subject to their respective upstream licenses. Applicable license and redistribution notices must accompany future packages.
+
+## ZAMPP intellectual property and AI usage (ZAIPP 1.0)
+
+Copyright © 2026-2027 ZAMPP Project.
+
+Published December 28, 2026. This notice covers eligible original ZAMPP component integration, packaging, documentation, Control Panel and Upgrade Engine work. Upstream software and its existing license permissions remain unaffected. The ZAMPP Project reserves applicable rights in its original contributions and identifiable modifications. Public availability does not itself grant unrestricted rights. Use, redistribution and automated processing remain subject to applicable licenses and law, including existing open-source permissions and lawful exceptions. Modified or unofficial packages must not be falsely represented as official ZAMPP releases.
+
+ZAMPP.org is the authoritative public policy source:
+
+- [ZAMPP AI Usage and Intellectual Property Policy (ZAIPP)](https://zampp.org/zaipp.php)
+- [ZAMPP Copyright and AI Usage Notice](https://zampp.org/ai-policy.php)
+- [Legal & Official Project Notice](https://zampp.org/legal.php)
+- [Publication Statement & Official Source Policy](https://zampp.org/publication_statement.php)
+- [Machine-readable ZAIPP policy](https://zampp.org/.well-known/zampp-ai-policy.json)
+
+This documentation notice does not alter existing licenses, third-party rights, previously released packages or their integrity information. It does not imply that historical packages contain ZAIPP notices.
